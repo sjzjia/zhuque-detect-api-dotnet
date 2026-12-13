@@ -1,0 +1,18 @@
+bin/
+obj/
+*.user
+*.suo
+*.nupkg
+*.snupkg
+
+# 测试与覆盖率
+TestResults/
+coverage*.xml
+coverage*.json
+
+# IDE
+.vs/
+.idea/
+.vscode/
+*.csproj.user
+.DS_Store

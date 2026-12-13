@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <RootNamespace>Sbnew.AigcDetect</RootNamespace>
+    <AssemblyName>Sbnew.AigcDetect</AssemblyName>
+
+    <PackageId>Sbnew.AigcDetect</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>sbnew.top</Authors>
+    <Company>sbnew.top</Company>
+    <Description>AIGC 检测 API（文本 / 图片 AI 生成内容检测）的 .NET SDK：提交、幂等重试、自动轮询、结果解析与错误分类</Description>
+    <PackageTags>aigc;ai-content-detection;ai-text-detection;ai-image-detection;api-client</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://sbnew.top</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/sjzjia/aigc-detect-api-dotnet</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>
