@@ -165,8 +165,8 @@ using var client = new AigcDetectClient("sk-zq-xxxx", new AigcDetectOptions
 ## 本地开发
 
 ```bash
-git clone https://github.com/sjzjia/aigc-detect-api-dotnet.git
-cd aigc-detect-api-dotnet
+git clone https://github.com/sjzjia/zhuque-detect-api-dotnet.git
+cd zhuque-detect-api-dotnet
 dotnet test      # 单元测试，用桩 HttpMessageHandler，不访问真实接口
 ```
 

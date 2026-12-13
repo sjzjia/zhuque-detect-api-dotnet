@@ -16,7 +16,7 @@
     <PackageTags>aigc;ai-content-detection;ai-text-detection;ai-image-detection;api-client</PackageTags>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageProjectUrl>https://sbnew.top</PackageProjectUrl>
-    <RepositoryUrl>https://github.com/sjzjia/aigc-detect-api-dotnet</RepositoryUrl>
+    <RepositoryUrl>https://github.com/sjzjia/zhuque-detect-api-dotnet</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <GenerateDocumentationFile>false</GenerateDocumentationFile>
